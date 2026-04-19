@@ -1,0 +1,23 @@
+{
+  "name": "forge",
+  "version": "1.0.0",
+  "description": "Ops toolkit for Claude Code power users: worktree-based batch dispatcher, prompt-cache observability, per-agent context distillation.",
+  "homepage": "https://github.com/ftuga/Forge",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "claude-code",
+    "batch",
+    "worktree",
+    "observability",
+    "prompt-cache",
+    "distillation",
+    "ops"
+  ],
+  "commands": [
+    { "name": "batch-plan",     "file": "commands/batch-plan.md" },
+    { "name": "batch-run",      "file": "commands/batch-run.md" },
+    { "name": "batch-status",   "file": "commands/batch-status.md" },
+    { "name": "cache-metrics",  "file": "commands/cache-metrics.md" },
+    { "name": "distill",        "file": "commands/distill.md" }
+  ]
+}

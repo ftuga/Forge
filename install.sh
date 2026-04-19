@@ -13,7 +13,7 @@ GREEN="\033[0;32m"; BLUE="\033[0;34m"; NC="\033[0m"
 echo -e "${BLUE}⬡ Forge installer${NC}"
 
 for f in batch.sh cache-metrics.sh distill.sh; do
-    cp "$FORGE_DIR/src/$f" "$HELPERS/$f"
+    cp "$FORGE_DIR/hooks/$f" "$HELPERS/$f"
     chmod +x "$HELPERS/$f"
     echo -e "  ${GREEN}✓${NC} $f → $HELPERS/"
 done
